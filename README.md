@@ -1,0 +1,7 @@
+Trait	Evidence In Email
+Spoofed Sender	Fake domain (chief-executive-officer@authwebmail.com)
+Header Discrepancies	Mismatched From/Reply-To/Return-Path
+Suspicious Link	https://f92c95-generic.alerting-services.com/c4660a70ac?t=Y2FtcGFpZ25HVUlEPWVlMGJlMTFmLTg1ZjgtNDYzMC05YWQ1LTA4OWY3MWYxY2MwYiZ0ZW5hbnRJRD1iOTEzNjMzNi02NDEzLTQ4ZDEtOWRjNy1kMjIyYjlmYTM1OWQmdGFyZ2V0RW1haWw9bmF2a2V0YW5wYXJhYjIzLmNzQGpzcG11bmkuYWMuaW4mdGVzdD10cnVlJmVUeXBlPUNhbklQaGlzaCZlVVJMPU5BJnJlcGx5VG89Tg==&p=17&l=ceo-payment-authorization-form
+Urgent/Threatening Language	 Payment-Authorization
+Mismatched URL	https://f92c95-generic.alerting-services.com/c4660a70ac?t=Y2FtcGFpZ25HVUlEPWVlMGJlMTFmLTg1ZjgtNDYzMC05YWQ1LTA4OWY3MWYxY2MwYiZ0ZW5hbnRJRD1iOTEzNjMzNi02NDEzLTQ4ZDEtOWRjNy1kMjIyYjlmYTM1OWQmdGFyZ2V0RW1haWw9bmF2a2V0YW5wYXJhYjIzLmNzQGpzcG11bmkuYWMuaW4mdGVzdD10cnVlJmVUeXBlPUNhbklQaGlzaCZlVVJMPU5BJnJlcGx5VG89Tg==&p=17&l=ceo-payment-authorization-form
+Generic Greeting/Minor Errors	“Test”
